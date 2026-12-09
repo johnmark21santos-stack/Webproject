@@ -8,7 +8,7 @@ public class Main {
 
         BankAccount account = new BankAccount(
             "ACC-1001",
-            "Alex Cruz",
+            "John Mark",
             500.00
         );
 
